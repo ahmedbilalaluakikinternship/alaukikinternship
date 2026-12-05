@@ -1799,3 +1799,85 @@ Completed the main API layer of the Employee and Task Management System by imple
 
 **Technologies Used:** Python, Django, Django REST Framework, Django Cache Framework, Django ORM, SQLite/MySQL, WSGI, ASGI, VS Code.
 
+### Day 34 — Web Application Security
+
+**Objective:** Understand web application security concepts and identify common security vulnerabilities. Review and secure the existing Main Django Project by improving authentication, authorization, input validation, and security configurations.
+
+**Topics Covered:**
+- OWASP Top 10 overview
+- SQL injection and parameterized queries
+- Cross-site scripting (XSS)
+- CSRF and CORS
+- Broken access control
+- Password and secret management
+- Secure cookies and HTTPS
+- File upload validation
+- Rate limiting and abuse prevention
+- Dependency vulnerability checks
+
+**Practical Tasks:**
+- Perform a security review of the existing application.
+- Review common OWASP Top 10 security risks.
+- Check SQL injection and XSS protection.
+- Verify CSRF protection and CORS configuration.
+- Test role-based permissions and restricted access.
+- Review password and secret management.
+- Check secure cookies and HTTPS settings.
+- Validate file upload restrictions.
+- Review rate limiting and abuse prevention.
+- Check dependencies for known vulnerabilities.
+- Review environment variables and Django security settings.
+
+**Project Work:**
+- Fix identified security issues in the existing Main Django Project.
+- Strengthen authentication and role-based authorization.
+- Prevent unauthorized access to restricted resources.
+- Improve database query safety and input validation.
+- Verify CSRF, XSS, and secure cookie protections.
+- Strengthen file upload validation.
+- Secure environment variables and sensitive information.
+- Apply appropriate rate limiting.
+- Review and update vulnerable dependencies.
+- Test the application after security improvements.
+
+**Technologies Used:** Python, Django, Django REST Framework, JavaScript, HTML5, CSS3, Bootstrap, SQL, Django Security Middleware, Environment Variables, OWASP Security Guidelines, VS Code.
+
+### Day 35 — Automated Testing
+
+**Objective:** Understand automated testing techniques and establish a reliable testing system for the existing Django application to verify functionality, identify errors, and improve application reliability.
+
+**Topics Covered:**
+- Unit, integration and end-to-end testing
+- Django TestCase and pytest
+- Test fixtures and factories
+- Mocking external services
+- API testing
+- Authentication and authorization tests
+- Regression testing
+- Coverage reports
+- Property-based testing introduction
+- Basic performance testing
+
+**Practical Tasks:**
+- Test Django models, views, and API endpoints.
+- Test valid and invalid input data.
+- Verify authentication and authorization.
+- Test permission failures and unauthorized requests.
+- Use Django TestCase and pytest.
+- Prepare test data using fixtures and factories.
+- Mock external services where required.
+- Generate and analyze test coverage reports.
+- Perform basic performance testing.
+- Fix issues identified during testing.
+
+**Project Work:**
+- Establish a reliable automated test suite in the existing Main Django Project.
+- Create organized tests for application modules.
+- Test employee, project, and task functionality.
+- Verify CRUD operations and API responses.
+- Test authentication and role-based permissions.
+- Add regression tests.
+- Generate test coverage reports.
+- Improve application reliability through automated testing.
+
+**Technologies Used:** Python, Django, Django REST Framework, Django TestCase, pytest, pytest-django, Factory Boy, Coverage.py, Mocking, SQLite/MySQL, VS Code.
