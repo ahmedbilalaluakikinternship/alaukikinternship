@@ -1881,3 +1881,80 @@ Completed the main API layer of the Employee and Task Management System by imple
 - Improve application reliability through automated testing.
 
 **Technologies Used:** Python, Django, Django REST Framework, Django TestCase, pytest, pytest-django, Factory Boy, Coverage.py, Mocking, SQLite/MySQL, VS Code.
+
+### Day 36 — Logging, Documentation and Code Quality
+
+**Objective:** Understand logging, debugging, documentation, and code quality practices to make the existing Main Django Project more maintainable, reliable, and easier to debug.
+
+**Topics Covered:**
+- Python logging levels and handlers
+- Tracebacks and debugging
+- Structured logging concepts
+- API documentation with OpenAPI
+- Docstrings and README writing
+- Linting and formatting
+- Static analysis and type checking
+- Code review practices
+- Dependency management
+
+**Practical Tasks:**
+- Configure application logging.
+- Add useful logs for important operations and errors.
+- Analyze tracebacks and debug application issues.
+- Document environment setup and project configuration.
+- Document API endpoints using OpenAPI.
+- Add docstrings to important functions and classes.
+- Run linting and formatting tools.
+- Perform static analysis and type checking.
+- Review and refactor selected code.
+- Organize project dependencies.
+
+**Project Work:**
+- Improve code quality in the existing Main Django Project.
+- Add useful application logs and improve debugging.
+- Prepare environment setup documentation.
+- Maintain API documentation.
+- Improve code readability using docstrings.
+- Run code quality and static analysis checks.
+- Review and refactor selected code.
+- Maintain organized dependencies.
+- Prepare clean, reliable, and well-documented code.
+
+**Technologies and Tools Used:** Python, Django, Django REST Framework, Python Logging, OpenAPI/Swagger, Ruff/Pylint, Black, Static Analysis Tools, Type Checking Tools, Git, GitHub, VS Code.
+
+### Day 37 — Background Jobs, Redis and Celery
+
+**Objective:** Understand background task processing using Redis and Celery to handle time-consuming operations, automate notifications, and improve application responsiveness in the existing Main Django Project.
+
+**Topics Covered:**
+- Background task processing
+- Redis fundamentals
+- Celery workers and task queues
+- Scheduling recurring tasks
+- Retries and failure handling
+- Idempotency and duplicate execution
+- Email notifications
+- Cache use cases
+
+**Practical Tasks:**
+- Configure Redis as a Celery message broker.
+- Integrate Celery with the existing Django project.
+- Create and configure background tasks.
+- Send task reminder emails.
+- Schedule recurring tasks using Celery Beat.
+- Implement task retries and failure handling.
+- Understand idempotency and prevent duplicate execution.
+- Explore Redis caching.
+- Test background task execution.
+
+**Project Work:**
+- Add background notifications and reminders to the existing Main Django Project.
+- Integrate Redis and Celery.
+- Implement automatic task reminder emails.
+- Schedule recurring notification jobs.
+- Handle failed tasks using retry mechanisms.
+- Prevent duplicate notifications.
+- Improve application responsiveness through background processing.
+- Use caching where appropriate.
+
+**Technologies Used:** Python, Django, Django REST Framework, Celery, Redis, Celery Beat, Email Backend, SQLite/MySQL, VS Code.     
